@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-21",
+  "updated": "2026-12-03",
   "authority": "BRAND-GUIDE.md",
   "path_base": "Branding folder",
   "source": "codex://threads/01a1ab5c-f2b1-7822-8aea-a0c008b598c0",
@@ -74,14 +74,15 @@
       "home_screen_label": "Tether"
     },
     {
-      "product": "SIFT",
-      "status": "approved_primary",
+      "product": "Refract",
+      "status": "historical_approved_artwork",
       "path": "assets/sift/sift-converging-frames-dock-v2.png",
       "approved": "2026-11-13",
       "decision_source": "codex://threads/01a1d5d1-b330-7681-853d-67642129e0ff",
-      "approval": "I like that. Let\u2019s use it for SIFT and go ahead with the family facelift and the 12 quick-destination buttons, with their settings in Preferences.",
-      "store_name": "SIFT | Doxle",
-      "home_screen_label": "SIFT"
+      "approval": "I like that. Let’s use it for SIFT and go ahead with the family facelift and the 12 quick-destination buttons, with their settings in Preferences.",
+      "store_name": "Refract | Doxle",
+      "home_screen_label": "Refract",
+      "notes": "Approved 2026-11-13 as SIFT. SIFT was renamed Refract and broadened (2026-11-29/12-01); superseded by assets/refract/refract-icon-v3.png on 2026-12-02. Retained for provenance."
     },
     {
       "product": "Cue",
@@ -126,12 +127,13 @@
         1024,
         1024
       ],
-      "notes": "Transparent raster derivative of selected D. Company name remains provisional; not a vector master.",
+      "notes": "Transparent raster derivative of the selected D. Doxle confirmed as the company name 2026-12-01. Not a vector master. Web use: the D beside live \"Doxle\" text so the mark works in light and dark themes.",
       "variants": [
         "assets/doxle/exports/doxle-D-transparent-512.png",
         "assets/doxle/exports/doxle-D-transparent-256.png",
         "assets/doxle/exports/doxle-D-transparent-128.png"
-      ]
+      ],
+      "master": "assets/doxle/exports/doxle-D-transparent-master-v1.png"
     },
     {
       "product": "Duke",
@@ -163,6 +165,177 @@
       "name_approved": "2026-11-20",
       "approval_source": "codex://threads/01a1ba4a-f2d2-75a1-90a3-7d7f4130839c",
       "note": "Shannon selected the name. Artwork remains proposed. Generated raster/ICNS candidates are build outputs; not release approval."
+    },
+    {
+      "product": "Cadence",
+      "status": "approved_primary",
+      "path": "assets/cadence/Cadence.png",
+      "store_name": "Cadence | Doxle",
+      "home_screen_label": "Cadence",
+      "decision_source": "Owner handoff 'Doxle Site, Dashboard & Brand Handoff', 2026-11-29 (masters supplied in app-icons.zip / standalone PNGs)",
+      "size": [
+        1254,
+        1254
+      ],
+      "format": "RGB PNG",
+      "notes": "Formerly Calendar Sync (old name retired everywhere 2026-12-03)."
+    },
+    {
+      "product": "Sentinel",
+      "status": "approved_primary",
+      "path": "assets/sentinel/sentinelIcon.png",
+      "store_name": "Sentinel | Doxle",
+      "home_screen_label": "Sentinel",
+      "decision_source": "Owner handoff 'Doxle Site, Dashboard & Brand Handoff', 2026-11-29 (masters supplied in app-icons.zip / standalone PNGs)",
+      "size": [
+        1254,
+        1254
+      ],
+      "format": "RGB PNG",
+      "notes": "Formerly Time Card Manager (old name retired everywhere 2026-12-03). Handoff lists it as sentinel.png; file is sentinelIcon.png."
+    },
+    {
+      "product": "Handoff",
+      "status": "approved_primary",
+      "path": "assets/handoff/handoff.png",
+      "store_name": "Handoff | Doxle",
+      "home_screen_label": "Handoff",
+      "decision_source": "Owner handoff 'Doxle Site, Dashboard & Brand Handoff', 2026-11-29 (masters supplied in app-icons.zip / standalone PNGs)",
+      "size": [
+        1024,
+        1024
+      ],
+      "format": "RGB PNG",
+      "notes": "Formerly Closing Checklist (old name retired everywhere 2026-12-03). 1024 master, smaller than the 1254 set."
+    },
+    {
+      "product": "Trace",
+      "status": "approved_primary",
+      "path": "assets/trace/trace.png",
+      "store_name": "Trace | Doxle",
+      "home_screen_label": "Trace",
+      "decision_source": "Owner handoff 'Doxle Site, Dashboard & Brand Handoff', 2026-11-29 (masters supplied in app-icons.zip / standalone PNGs)",
+      "size": [
+        1254,
+        1254
+      ],
+      "format": "RGB PNG"
+    },
+    {
+      "product": "Dispatch",
+      "status": "approved_primary",
+      "path": "assets/dispatch/dispatch.png",
+      "store_name": "Dispatch | Doxle",
+      "home_screen_label": "Dispatch",
+      "decision_source": "Owner handoff 'Doxle Site, Dashboard & Brand Handoff', 2026-11-29 (masters supplied in app-icons.zip / standalone PNGs)",
+      "size": [
+        1254,
+        1254
+      ],
+      "format": "RGB PNG",
+      "notes": "Updated version per the 2026-11-29 handoff."
+    },
+    {
+      "product": "Fuse",
+      "status": "approved_primary",
+      "path": "assets/fuse/fuseIcon.png",
+      "store_name": "Fuse | Doxle",
+      "home_screen_label": "Fuse",
+      "decision_source": "Owner handoff 'Doxle Site, Dashboard & Brand Handoff', 2026-11-29 (masters supplied in app-icons.zip / standalone PNGs)",
+      "size": [
+        1254,
+        1254
+      ],
+      "format": "RGB PNG"
+    },
+    {
+      "product": "Roster",
+      "status": "approved_primary",
+      "path": "assets/roster/Roster.png",
+      "store_name": "Roster | Doxle",
+      "home_screen_label": "Roster",
+      "decision_source": "Owner handoff 'Doxle Site, Dashboard & Brand Handoff', 2026-11-29 (masters supplied in app-icons.zip / standalone PNGs)",
+      "size": [
+        1254,
+        1254
+      ],
+      "format": "RGB PNG",
+      "notes": "Product not yet planned (form/platforms undecided as of 2026-12-03); not public. Artwork only."
+    },
+    {
+      "product": "Duke",
+      "status": "approved_primary",
+      "path": "assets/duke/exports/duke-app-icon-master-v1.png",
+      "store_name": "Duke | Doxle",
+      "home_screen_label": "Duke",
+      "decision_source": "Owner handoff 'Doxle Site, Dashboard & Brand Handoff', 2026-11-29 (masters supplied in app-icons.zip / standalone PNGs)",
+      "size": [
+        1254,
+        1254
+      ],
+      "format": "RGB PNG",
+      "notes": "Listed among existing approved masters in the 2026-11-29 handoff."
+    },
+    {
+      "product": "Refract",
+      "status": "approved_primary",
+      "path": "assets/refract/refract-icon-v3.png",
+      "store_name": "Refract | Doxle",
+      "home_screen_label": "Refract",
+      "approved": "2026-12-02",
+      "decision_source": "Claude chat, slpcc63.com project, 2026-12-02",
+      "approval": "I think I like the first new one",
+      "size": [
+        1254,
+        1254
+      ],
+      "format": "RGB PNG",
+      "notes": "Full-bleed midnight tile, straight cyan beam folding into a cyan-to-violet triangle. Reads as play at small sizes."
+    },
+    {
+      "product": "Refract",
+      "status": "historical_artwork",
+      "path": "assets/refract/refract-icon-standalone-v1.png",
+      "store_name": "Refract | Doxle",
+      "home_screen_label": "Refract",
+      "decision_source": "Owner handoff 'Doxle Site, Dashboard & Brand Handoff', 2026-11-29 (masters supplied in app-icons.zip / standalone PNGs)",
+      "size": [
+        1254,
+        1254
+      ],
+      "format": "RGBA PNG",
+      "notes": "Transparent glass-tile art supplied 2026-11-29; replaced by refract-icon-v3 on 2026-12-02 because it read smaller than the full-bleed family."
+    },
+    {
+      "product": "Lens",
+      "status": "approved_primary",
+      "path": "assets/lens/lens-stacked-cards-v1.png",
+      "store_name": "Lens | Doxle",
+      "home_screen_label": "Lens",
+      "created": "2026-12-02",
+      "size": [
+        1254,
+        1254
+      ],
+      "format": "RGB PNG",
+      "notes": "Stacked profile cards with scan brackets around an amber figure. Lens is paused and kept off the main Doxle homepage.",
+      "approved": "2026-12-03",
+      "decision_source": "Claude chat, slpcc63.com project, 2026-12-03",
+      "approval": "on lens, mark the one with square cards and the scan brackets as approved"
+    },
+    {
+      "product": "Lens",
+      "status": "unselected_alternative",
+      "path": "assets/lens/lens-orbit-circle-v1.png",
+      "store_name": "Lens | Doxle",
+      "home_screen_label": "Lens",
+      "created": "2026-12-02",
+      "size": [
+        1254,
+        1254
+      ],
+      "format": "RGB PNG",
+      "notes": "Owner-supplied alternative; reads as contacts/community and fills more of the tile than the family."
     }
   ],
   "symbol_library": {
@@ -197,5 +370,6 @@
     "home_screen": "Bare product name",
     "approved": "2026-11-15",
     "source": "codex://threads/01a1ab5c-f2b1-7822-8aea-a0c008b598c0"
-  }
+  },
+  "repository_files": "As of 2026-12-03 the approved product masters listed with status approved_primary (and the Doxle D exports) are committed in this repository at their indexed paths. Other indexed paths (backups, alternatives, historical Cue/Daybreak art, Duke exports/appiconset, Span source) remain in the local Branding folder only."
 }

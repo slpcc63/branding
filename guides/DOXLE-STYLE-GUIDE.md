@@ -22,7 +22,7 @@ The existing brand identity and approved artwork remain authoritative in [the br
 
 These foundations apply to the shared Doxle software and website family. Product-specific exceptions must be deliberate and documented. Creative projects retain their established visual identity and canon.
 
-The current catalog includes Doxle, Cue, Prism by SLPCC63, Portal, Tether, Trace, Trace for Alexa, Cadence, Sentinel, Handoff, Fuse, SIFT and Dispatch. Some entries still lack a collected approved master; consult the asset index before integration.
+The current catalog includes Doxle, Cue, Prism, Portal, Tether, Trace, Trace for Alexa, Cadence, Sentinel, Handoff, Fuse, Refract (formerly SIFT), Dispatch, Duke, Span, Roster and Lens. Approved masters for Cadence, Sentinel, Handoff, Trace, Fuse, Dispatch, Roster and Refract were collected December 3, 2026; Lens’s icon was approved December 3, 2026. Consult the asset index before integration.
 
 Coverage has not been reconciled against the current hosted Compass inventory. Do not describe the workbook or this guide as covering every Compass project. Compass remains the project source; the branding folder is the appearance and artwork source. A future coverage review should match verified project identities to brand entries and record approved artwork, missing assets, applicable style exceptions and implementation status separately.
 
@@ -57,9 +57,13 @@ Proposed semantic theme defaults:
 | Secondary text | #4E5B73 | #B8C3DB |
 | Primary action | #354AC8 | #B7C6FF |
 | Text on primary action | #FFFFFF | #111A36 |
+| Primary button fill | #354AC8 | #4B63F2 |
+| Text on primary button | #FFFFFF | #FFFFFF |
 | Link | #354AC8 | #B7C6FF |
 | Decorative border | #DFE4EF | #303B58 |
 | Essential control outline | #68748A | #8493B2 |
+
+Websites and apps follow the person's device appearance setting; dark is the fallback (owner decision, December 1, 2026). Primary buttons use the button fill (December 3, 2026); links and focus keep the action color.
 
 Use semantic roles rather than applying raw brand colors everywhere. Pale decorative borders may separate cards; essential controls need sufficiently visible outlines. Amber is not automatically a warning, and blue is not automatically success. Pair status color with an icon and plain-language label. Establish status colors with the implementation’s contrast checks.
 
@@ -106,7 +110,7 @@ Place blue-violet ambient light behind hero artwork or a key feature, keeping th
 
 | Component | Appearance and behavior |
 | --- | --- |
-| Primary button | Solid theme action color, clear verb, one dominant action per decision area. |
+| Primary button | Solid primary button fill with its text color, clear verb, one dominant action per decision area. |
 | Secondary button | Quiet surface with visible outline; supports the primary action. |
 | Text action | Recognizable link treatment with visible hover and keyboard focus. |
 | Destructive action | Explicit wording and a distinct danger treatment; request confirmation when consequences warrant it. |
