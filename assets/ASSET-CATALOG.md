@@ -1,5 +1,30 @@
 # Doxle interface icon catalog
 
+## Product artwork
+
+Approved product icons and brand marks committed here (December 3, 2026). Full square masters; let the platform apply its mask. Store names follow "[Product] | Doxle"; home-screen labels use the bare name. Status and decision sources are in [ASSET-INDEX.json](ASSET-INDEX.json).
+
+| Product | Status | File |
+| --- | --- | --- |
+| Doxle | selected symbol, transparent D exports | [1024](doxle/exports/doxle-D-transparent-1024.png) · [512](doxle/exports/doxle-D-transparent-512.png) · [256](doxle/exports/doxle-D-transparent-256.png) · [128](doxle/exports/doxle-D-transparent-128.png) · [master](doxle/exports/doxle-D-transparent-master-v1.png) · [lockup reference](doxle/doxle-geometric-v3.png) |
+| Cadence | approved primary | [Cadence.png](cadence/Cadence.png) |
+| Sentinel | approved primary | [sentinelIcon.png](sentinel/sentinelIcon.png) |
+| Handoff | approved primary (1024) | [handoff.png](handoff/handoff.png) |
+| Trace | approved primary | [trace.png](trace/trace.png) |
+| Dispatch | approved primary | [dispatch.png](dispatch/dispatch.png) |
+| Fuse | approved primary | [fuseIcon.png](fuse/fuseIcon.png) |
+| Refract | approved primary (Dec 2, 2026) | [refract-icon-v3.png](refract/refract-icon-v3.png) |
+| Refract | historical | [refract-icon-standalone-v1.png](refract/refract-icon-standalone-v1.png) |
+| Prism | approved primary | [prism-chaos-to-focus-v1.png](prism/prism-chaos-to-focus-v1.png) |
+| Cue | approved primary | [cue-guiding-ribbon-v1.png](cue/cue-guiding-ribbon-v1.png) |
+| Portal | approved primary | [portal-gateway-concept-v1.png](portal/portal-gateway-concept-v1.png) |
+| Tether | approved primary (not public) | [tether-tail-variation-v2.png](messenger/tether-tail-variation-v2.png) |
+| Duke | approved app-icon master | [duke-app-icon-master-v1.png](duke/exports/duke-app-icon-master-v1.png) |
+| Roster | approved artwork (product not planned; not public) | [Roster.png](roster/Roster.png) |
+| Lens | candidates (paused; not on the homepage) | [stacked cards](lens/lens-stacked-cards-v1.png) · [orbit circle](lens/lens-orbit-circle-v1.png) |
+
+Still missing: Trace for Alexa artwork; Span artwork is a proposed candidate kept in its project.
+
 ## Shared interface symbols
 
 500 named raster UI symbols,2000 transparent PNG exports in32,64,128,256 pixels. Current full catalog includes the original200 and300 project-focused additions. Raster resolution, semantic labels and actual-size suitability must be considered during app integration. Product icon approvals remain separate.

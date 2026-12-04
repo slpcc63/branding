@@ -1,6 +1,6 @@
 # Doxle Design System
 
-First edition · 0.1 · November 15, 2026 · Draft for review
+First edition · 0.1 · November 15, 2026 · Draft for review · Owner decisions recorded December 3, 2026
 
 Doxle products should help people feel capable, supported and oriented. The shared system combines calm readable interfaces with luminous blue-violet artwork, warm amber focal accents and softened surfaces. Each product retains its own purpose and recognizable symbol.
 
@@ -29,7 +29,7 @@ Approved November 15, 2026: store names follow “[Product] | Doxle” (Cue | Do
 
 ## Scope and authority
 
-The system supports Doxle software and the website. Creative projects keep their own canon and identity. The current branding catalog includes Cue, Prism, Portal, Tether, Trace, Trace for Alexa, Cadence, Sentinel, Handoff, Fuse, SIFT and Dispatch, plus Doxle itself. This is not a verified inventory of every current Compass project. A missing branding entry does not mean a project does not exist.
+The system supports Doxle software and the website. Creative projects keep their own canon and identity. The current branding catalog includes Cue, Prism, Portal, Tether, Trace, Trace for Alexa, Cadence, Sentinel, Handoff, Fuse, Refract (formerly SIFT), Dispatch, Duke, Span, Roster and Lens, plus Doxle itself. This is not a verified inventory of every current Compass project. A missing branding entry does not mean a project does not exist.
 
 The central brand guide governs identity and approval. This edition governs proposed shared interface conventions. Product requirements govern functionality. Platform conventions govern native behavior where they differ from the web examples. If these conflict, record the conflict rather than silently changing an approved identity or product behavior.
 
@@ -60,9 +60,15 @@ Use named roles such as canvas, surface, text and action. Do not choose colors i
 | Muted text | #4E5B73 | #B8C3DB |
 | Action | #354AC8 | #B7C6FF |
 | On action | #FFFFFF | #111A36 |
+| Button (primary fill) | #354AC8 | #4B63F2 |
+| On button | #FFFFFF | #FFFFFF |
 | Decorative border | #DFE4EF | #303B58 |
 | Control outline | #68748A | #8493B2 |
 | Focus | #354AC8 | #B7C6FF |
+
+**Appearance (owner decision, December 1, 2026):** websites and apps follow the person's device setting (`prefers-color-scheme` on the web, the system appearance natively), so a Mac set to Auto shows light by day and dark at night. Dark is the fallback. Design and verify both themes.
+
+**Primary button fill (December 3, 2026):** primary buttons use `button` / `onButton`, a stronger royal blue in dark mode than `action`, with a white label (4.8:1 dark, 6.9:1 light). Links, focus rings and selected states keep `action`, because the stronger blue fails text contrast on the dark canvas. Owner-suggested #3B82F6 was not used: white text on it is 3.7:1.
 
 Brand accents remain electric blue #568BFF, violet #9474FF and amber #FFB547. Gradients flow between cyan, blue and violet. Amber identifies warmth or a focal point; do not assign it conflicting status meanings within a screen. Status always includes words and, when useful, a symbol. Semantic success, warning and danger palettes require component-level review before adoption; this edition does not establish universal status colors.
 
@@ -157,6 +163,28 @@ Do not rely on a disappearing toast for a critical failure. Announce dynamic sta
 ### Tables and data displays
 
 Use descriptive column headings, consistent numeric alignment and explicit units. Sort controls expose their direction. Filters show their current state and have a clear reset. Bulk actions state how many records are affected. Charts need readable labels, non-color distinctions and a textual way to understand the important values.
+
+### Product availability labels
+
+Public sites and dashboards describe each product's real availability with these labels and no others. Always words, never color alone; amber is never a status.
+
+| Label | Meaning |
+| --- | --- |
+| Controlled pilot | Real businesses are using it by arrangement. Use only once a pilot is actually live. |
+| Pilot starting soon | A first business is lined up but not live yet (Cadence, December 2026). |
+| Assisted demo | Demonstrated with support; not self-service (Sentinel). |
+| Interactive prototype | Sample data only (Handoff). |
+| In development | Being built; not available. |
+| Early planning | Planned; not yet in development. |
+| Paused | Work stopped for now. |
+
+### Words to use and avoid
+
+- Use only current product names. Calendar Sync, Time Card Manager, Closing Checklist and SIFT are retired everywhere, with no "formerly" labels (December 3, 2026).
+- Lens: call the shared data the **recipe** (where a site's fields are and how to read them), and say plainly that profiles stay on the phone. Define "recipe" the first time it appears on a page.
+- Never use "crowdsourced" on its own in customer copy; name what is shared and what stays private.
+- Square extensions say "Requires a Square account" in plain text. Square's logo appears only as Square's official "Built with Square" badge, unaltered.
+- Make no claims a product cannot back up: no prices, reviews, user counts or "available now" for anything in development.
 
 ## Complete interaction patterns
 

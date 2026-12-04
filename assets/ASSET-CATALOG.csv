@@ -9,13 +9,25 @@ Product artwork,Prism,approved_primary,assets/prism/prism-chaos-to-focus-v1.png,
 Product artwork,Portal,approved_primary,assets/portal/portal-gateway-concept-v1.png,Master/reference,Portal | Doxle,Portal
 Product artwork,Tether,approved_primary,assets/messenger/tether-tail-variation-v2.png,Master/reference,Tether | Doxle,Tether
 Product artwork,Tether,backup,assets/messenger/messenger-conversation-concept-v1.png,Master/reference,Tether | Doxle,Tether
-Product artwork,SIFT,approved_primary,assets/sift/sift-converging-frames-dock-v2.png,Master/reference,SIFT | Doxle,SIFT
+Product artwork,Refract,historical_approved_artwork,assets/sift/sift-converging-frames-dock-v2.png,Master/reference,Refract | Doxle,Refract
 Product artwork,Cue,approved_primary,assets/cue/cue-guiding-ribbon-v1.png,Master/reference,Cue | Doxle,Cue
 Product artwork,Cue,unselected_alternative,assets/cue/cue-directional-token-v2.png,Master/reference,Cue | Doxle,Cue
 Product artwork,Cue,unselected_alternative,assets/cue/cue-one-focus-v3.png,Master/reference,Cue | Doxle,Cue
 Product artwork,Doxle,selected_symbol_reference,assets/doxle/doxle-geometric-v3.png,Master/reference,,
 Product artwork,Doxle,prepared_standalone_export,assets/doxle/exports/doxle-D-transparent-1024.png,1024; variants in index,,
 Product artwork,Duke,prepared_app_icon_export,assets/duke/exports/duke-app-icon-1024.png,1024; variants in index,Duke | Doxle,Duke
+Product artwork,Cadence,approved_primary,assets/cadence/Cadence.png,1254,Cadence | Doxle,Cadence
+Product artwork,Sentinel,approved_primary,assets/sentinel/sentinelIcon.png,1254,Sentinel | Doxle,Sentinel
+Product artwork,Handoff,approved_primary,assets/handoff/handoff.png,1024,Handoff | Doxle,Handoff
+Product artwork,Trace,approved_primary,assets/trace/trace.png,1254,Trace | Doxle,Trace
+Product artwork,Dispatch,approved_primary,assets/dispatch/dispatch.png,1254,Dispatch | Doxle,Dispatch
+Product artwork,Fuse,approved_primary,assets/fuse/fuseIcon.png,1254,Fuse | Doxle,Fuse
+Product artwork,Roster,approved_primary,assets/roster/Roster.png,1254,Roster | Doxle,Roster
+Product artwork,Duke,approved_primary,assets/duke/exports/duke-app-icon-master-v1.png,1254,Duke | Doxle,Duke
+Product artwork,Refract,approved_primary,assets/refract/refract-icon-v3.png,1254,Refract | Doxle,Refract
+Product artwork,Refract,historical_artwork,assets/refract/refract-icon-standalone-v1.png,1254,Refract | Doxle,Refract
+Product artwork,Lens,candidate,assets/lens/lens-stacked-cards-v1.png,1254,Lens | Doxle,Lens
+Product artwork,Lens,candidate,assets/lens/lens-orbit-circle-v1.png,1254,Lens | Doxle,Lens
 Interface symbol,daybreak-path,shared_raster_library,assets/symbols/catalog-500/256/daybreak-path.png,"32,64,128,256",,
 Interface symbol,prism-focus,shared_raster_library,assets/symbols/catalog-500/256/prism-focus.png,"32,64,128,256",,
 Interface symbol,trace,shared_raster_library,assets/symbols/catalog-500/256/trace.png,"32,64,128,256",,
