@@ -22,7 +22,7 @@ The existing brand identity and approved artwork remain authoritative in [the br
 
 These foundations apply to the shared Doxle software and website family. Product-specific exceptions must be deliberate and documented. Creative projects retain their established visual identity and canon.
 
-The current catalog includes Doxle, Cue, Prism, Portal, Tether, Trace, Trace for Alexa, Cadence, Sentinel, Handoff, Fuse, Refract (formerly SIFT), Dispatch, Duke, Span, Roster and Lens. Approved masters for Cadence, Sentinel, Handoff, Trace, Fuse, Dispatch, Roster and Refract were collected December 3, 2026; Lens has candidate artwork only. Consult the asset index before integration.
+The current catalog includes Doxle, Cue, Prism, Portal, Tether, Trace, Trace for Alexa, Cadence, Sentinel, Handoff, Fuse, Refract (formerly SIFT), Dispatch, Duke, Span, Roster and Lens. Approved masters for Cadence, Sentinel, Handoff, Trace, Fuse, Dispatch, Roster and Refract were collected December 3, 2026; Lens’s icon was approved December 3, 2026. Consult the asset index before integration.
 
 Coverage has not been reconciled against the current hosted Compass inventory. Do not describe the workbook or this guide as covering every Compass project. Compass remains the project source; the branding folder is the appearance and artwork source. A future coverage review should match verified project identities to brand entries and record approved artwork, missing assets, applicable style exceptions and implementation status separately.
 

@@ -308,7 +308,7 @@
     },
     {
       "product": "Lens",
-      "status": "candidate",
+      "status": "approved_primary",
       "path": "assets/lens/lens-stacked-cards-v1.png",
       "store_name": "Lens | Doxle",
       "home_screen_label": "Lens",
@@ -318,11 +318,14 @@
         1254
       ],
       "format": "RGB PNG",
-      "notes": "Owner-supplied option. Claude recommended it (reads as scanning a profile list); owner has not explicitly approved. Lens is paused and off the public homepage."
+      "notes": "Stacked profile cards with scan brackets around an amber figure. Lens is paused and kept off the main Doxle homepage.",
+      "approved": "2026-12-03",
+      "decision_source": "Claude chat, slpcc63.com project, 2026-12-03",
+      "approval": "on lens, mark the one with square cards and the scan brackets as approved"
     },
     {
       "product": "Lens",
-      "status": "candidate",
+      "status": "unselected_alternative",
       "path": "assets/lens/lens-orbit-circle-v1.png",
       "store_name": "Lens | Doxle",
       "home_screen_label": "Lens",

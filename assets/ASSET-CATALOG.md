@@ -21,7 +21,8 @@ Approved product icons and brand marks committed here (December 3, 2026). Full s
 | Tether | approved primary (not public) | [tether-tail-variation-v2.png](messenger/tether-tail-variation-v2.png) |
 | Duke | approved app-icon master | [duke-app-icon-master-v1.png](duke/exports/duke-app-icon-master-v1.png) |
 | Roster | approved artwork (product not planned; not public) | [Roster.png](roster/Roster.png) |
-| Lens | candidates (paused; not on the homepage) | [stacked cards](lens/lens-stacked-cards-v1.png) · [orbit circle](lens/lens-orbit-circle-v1.png) |
+| Lens | approved primary (Dec 3, 2026; paused, not on the homepage) | [lens-stacked-cards-v1.png](lens/lens-stacked-cards-v1.png) |
+| Lens | unselected alternative | [lens-orbit-circle-v1.png](lens/lens-orbit-circle-v1.png) |
 
 Still missing: Trace for Alexa artwork; Span artwork is a proposed candidate kept in its project.
 

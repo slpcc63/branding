@@ -26,8 +26,8 @@ Product artwork,Roster,approved_primary,assets/roster/Roster.png,1254,Roster | D
 Product artwork,Duke,approved_primary,assets/duke/exports/duke-app-icon-master-v1.png,1254,Duke | Doxle,Duke
 Product artwork,Refract,approved_primary,assets/refract/refract-icon-v3.png,1254,Refract | Doxle,Refract
 Product artwork,Refract,historical_artwork,assets/refract/refract-icon-standalone-v1.png,1254,Refract | Doxle,Refract
-Product artwork,Lens,candidate,assets/lens/lens-stacked-cards-v1.png,1254,Lens | Doxle,Lens
-Product artwork,Lens,candidate,assets/lens/lens-orbit-circle-v1.png,1254,Lens | Doxle,Lens
+Product artwork,Lens,approved_primary,assets/lens/lens-stacked-cards-v1.png,1254,Lens | Doxle,Lens
+Product artwork,Lens,unselected_alternative,assets/lens/lens-orbit-circle-v1.png,1254,Lens | Doxle,Lens
 Interface symbol,daybreak-path,shared_raster_library,assets/symbols/catalog-500/256/daybreak-path.png,"32,64,128,256",,
 Interface symbol,prism-focus,shared_raster_library,assets/symbols/catalog-500/256/prism-focus.png,"32,64,128,256",,
 Interface symbol,trace,shared_raster_library,assets/symbols/catalog-500/256/trace.png,"32,64,128,256",,
