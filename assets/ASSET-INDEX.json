@@ -305,37 +305,6 @@
       ],
       "format": "RGBA PNG",
       "notes": "Transparent glass-tile art supplied 2026-11-29; replaced by refract-icon-v3 on 2026-12-02 because it read smaller than the full-bleed family."
-    },
-    {
-      "product": "Lens",
-      "status": "approved_primary",
-      "path": "assets/lens/lens-stacked-cards-v1.png",
-      "store_name": "Lens | Doxle",
-      "home_screen_label": "Lens",
-      "created": "2026-12-02",
-      "size": [
-        1254,
-        1254
-      ],
-      "format": "RGB PNG",
-      "notes": "Stacked profile cards with scan brackets around an amber figure. Lens is paused and kept off the main Doxle homepage.",
-      "approved": "2026-12-03",
-      "decision_source": "Claude chat, slpcc63.com project, 2026-12-03",
-      "approval": "on lens, mark the one with square cards and the scan brackets as approved"
-    },
-    {
-      "product": "Lens",
-      "status": "unselected_alternative",
-      "path": "assets/lens/lens-orbit-circle-v1.png",
-      "store_name": "Lens | Doxle",
-      "home_screen_label": "Lens",
-      "created": "2026-12-02",
-      "size": [
-        1254,
-        1254
-      ],
-      "format": "RGB PNG",
-      "notes": "Owner-supplied alternative; reads as contacts/community and fills more of the tile than the family."
     }
   ],
   "symbol_library": {

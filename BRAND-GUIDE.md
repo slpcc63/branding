@@ -33,7 +33,6 @@ When a newer explicit decision conflicts with this guide, preserve its source, u
 | Refract | Mac media player that organizes a video library, edits metadata, trims, normalizes audio and converts video | Renamed from SIFT and broadened (owner, December 1, 2026); SIFT is retired from customer copy. Tagline: “Video, in your light.” Icon: assets/refract/refract-icon-v3.png, chosen December 2, 2026 (full-bleed midnight tile, straight cyan beam folding into a cyan-to-violet triangle). The SIFT converging-frames icon (approved November 13, 2026) and the refract-icon-standalone-v1 glass tile are kept as history. |
 | Dispatch | Visual command launcher for macOS | Approved master assets/dispatch/dispatch.png (updated version) collected December 3, 2026. |
 | Roster | Doxle’s own time-card management software, an alternative to Square that will connect with Cadence, Handoff and Sentinel | Name and artwork (assets/roster/Roster.png) supplied November 29, 2026. Not yet planned; form and platforms undecided. Not public. |
-| Lens | Filters dating and hookup sites’ profiles by what the user wants; learns each site’s fields | Paused. Shared data is called the **recipe**; profiles stay on the phone; never “crowdsourced” in customer copy. Kept off the main Doxle homepage, away from the business tools (December 3, 2026); gets its own page when it resumes. Icon approved December 3, 2026: assets/lens/lens-stacked-cards-v1.png (stacked profile cards with scan brackets around an amber figure); the orbit-circle option is an unselected alternative. |
 
 | Span | On-screen width × height measurement, bundled with Dispatch and offered as a standalone Mac utility | Name selected November 20, 2026 in codex://threads/01a1ba4a-f2d2-75a1-90a3-7d7f4130839c. Store name Span &#124; Doxle; app label Span. Bracket/ruler artwork remains a proposed candidate; release and full interaction QA pending. Initial collision screening is not availability or legal clearance. |
 
@@ -45,9 +44,10 @@ Momentum is retired. Retain its historical artwork and records only; no service 
 
 - Only current product names appear in customer-facing copy (site, app, emails, texts). No "formerly" labels.
 - Product availability uses the labels in the design system (Controlled pilot, Pilot starting soon, Assisted demo, Interactive prototype, In development, Early planning, Paused). No business is live yet as of December 3, 2026.
-- Name what is shared and what stays private instead of saying "crowdsourced". For Lens the shared data is the "recipe".
+- Name what is shared and what stays private instead of saying "crowdsourced".
 - Square extensions say "Requires a Square account". Square's logo only as its official "Built with Square" badge, unaltered.
-- Not on the public homepage: Compass, Tether, Roster, Trace for Alexa, Lens.
+- Not on the public homepage: Compass, Tether, Roster, Trace for Alexa.
+- Lens is no longer a Doxle product (December 8, 2026): it became Cruise Control, a separate product outside the Doxle family. Its artwork and rules live with that project.
 
 ## Design system
 
